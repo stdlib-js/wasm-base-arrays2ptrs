@@ -2,6 +2,50 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-16)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f52ed45`](https://github.com/stdlib-js/stdlib/commit/f52ed4508f16239796ef9fec407eda5d63d65828) - preserve zero stride in `wasm/base/arrays2ptrs` [(#17546)](https://github.com/stdlib-js/stdlib/pull/17546)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`f52ed45`](https://github.com/stdlib-js/stdlib/commit/f52ed4508f16239796ef9fec407eda5d63d65828) - **fix:** preserve zero stride in `wasm/base/arrays2ptrs` [(#17546)](https://github.com/stdlib-js/stdlib/pull/17546) _(by Chanho Lee)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Chanho Lee
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.1.1">
 
 ## 0.1.1 (2026-02-08)
